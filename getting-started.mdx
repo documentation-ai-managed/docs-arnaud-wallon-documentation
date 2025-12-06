@@ -1,0 +1,92 @@
+---
+title: Getting Started
+description: Step-by-step guide to setting up and using OpenSEO Studio
+---
+
+## Installation
+
+Getting started with OpenSEO Studio is straightforward. Since it's a client-side application, no complex installation is required.
+
+<Steps>
+  <Step title="Access the Application" icon="globe">
+    Navigate to the OpenSEO Studio web application in your browser.
+  </Step>
+  <Step title="Prepare Your API Key" icon="key">
+    Obtain an API key from OpenRouter if you haven't already.
+    
+    <CodeGroup tabs="Instructions">
+      ```javascript
+      // Visit https://openrouter.ai/keys to generate your API key
+      const apiKey = 'your-openrouter-api-key';
+      ```
+    </CodeGroup>
+  </Step>
+  <Step title="Configure Settings" icon="settings">
+    Enter your API key and customize generation parameters.
+  </Step>
+  <Step title="Generate Your First Article" icon="file-text">
+    Input your topic and click generate to create SEO content.
+  </Step>
+</Steps>
+
+## Basic Usage
+
+<Tabs>
+  <Tab title="Web Interface" icon="monitor">
+    Use the intuitive web interface to generate content.
+    
+    <Callout kind="tip">The interface works offline once loaded, ensuring privacy.</Callout>
+  </Tab>
+  <Tab title="API Integration" icon="code">
+    For developers, integrate directly with the API.
+    
+    <Request tabs="JavaScript" show-lines="true">
+      ```javascript
+      fetch('/generate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ topic: 'SEO Best Practices', apiKey: 'your-key' })
+      });
+      ```
+    </Request>
+  </Tab>
+</Tabs>
+
+## Configuration Options
+
+<Expandable title="Advanced Settings" default-open="false">
+  Customize the generation process with various parameters.
+  
+  - **Tone**: Choose between professional, casual, or technical
+  - **Length**: Specify word count or character limits
+  - **Keywords**: Include target keywords for SEO optimization
+  - **Format**: Select output format (Markdown, HTML, plain text)
+</Expandable>
+
+<ExpandableGroup>
+  <Expandable title="SEO Optimization Tips">
+    Focus on long-tail keywords and natural language patterns.
+  </Expandable>
+  <Expandable title="Content Quality Checks">
+    Always review generated content for accuracy and relevance.
+  </Expandable>
+</ExpandableGroup>
+
+## Troubleshooting
+
+<Callout kind="info">If you encounter issues, ensure your API key is valid and has sufficient credits.</Callout>
+
+Common problems include:
+- Invalid API key format
+- Network connectivity issues
+- Browser compatibility problems
+
+<Update label="2024-10-10" description="v0.9.0" tags={["improvement"]}>
+
+## Beta Features
+
+- Enhanced error handling
+- Improved user interface
+- Better SEO optimization algorithms
+
+</Update>

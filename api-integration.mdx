@@ -1,0 +1,88 @@
+---
+title: API Integration
+description: Guide to connecting and using OpenRouter API with OpenSEO Studio
+---
+
+## API Key Setup
+
+To use OpenSEO Studio, you need a valid OpenRouter API key. This ensures secure and controlled content generation.
+
+<Steps>
+  <Step title="Obtain API Key" icon="key">
+    Visit OpenRouter's website and create an account.
+    
+    <CodeGroup tabs="Steps">
+      ```javascript
+      // 1. Go to https://openrouter.ai/
+      // 2. Sign up for an account
+      // 3. Navigate to API Keys section
+      // 4. Generate a new key
+      ```
+    </CodeGroup>
+  </Step>
+  <Step title="Secure Storage" icon="lock">
+    Store your API key securely - never share it publicly.
+  </Step>
+  <Step title="Input in Application" icon="settings">
+    Enter the key in OpenSEO Studio's configuration panel.
+  </Step>
+</Steps>
+
+## Integration Methods
+
+<Tabs>
+  <Tab title="Direct Input" icon="keyboard">
+    Manually enter your API key in the application.
+    
+    <Callout kind="danger">Never store API keys in publicly accessible code or repositories.</Callout>
+  </Tab>
+  <Tab title="Environment Variables" icon="terminal">
+    For advanced users, load from environment variables.
+    
+    <Request tabs="JavaScript" show-lines="true">
+      ```javascript
+      const apiKey = process.env.OPENROUTER_API_KEY;
+      // Use the key in your application
+      ```
+    </Request>
+  </Tab>
+</Tabs>
+
+## Rate Limits and Costs
+
+<Expandable title="Understanding API Limits" default-open="true">
+  OpenRouter has rate limits and costs associated with API usage.
+  
+  - **Rate Limits**: Vary by model and account tier
+  - **Cost Structure**: Pay per token used
+  - **Free Tier**: Limited usage for testing
+</Expandable>
+
+<ExpandableGroup>
+  <Expandable title="Cost Optimization">
+    Choose efficient models and monitor your usage regularly.
+  </Expandable>
+  <Expandable title="Error Handling">
+    Implement retry logic for rate limit errors.
+  </Expandable>
+</ExpandableGroup>
+
+## Security Best Practices
+
+<Callout kind="info">Always use HTTPS when transmitting API keys.</Callout>
+
+Key security measures:
+- Never log API keys in application output
+- Rotate keys regularly
+- Use environment variables for sensitive data
+- Monitor API usage for unauthorized access
+
+<Update label="2024-09-25" description="v0.8.0" tags={["security", "improvement"]}>
+
+## Security Enhancements
+
+- Improved API key validation
+- Enhanced error messages
+- Better rate limit handling
+
+</Update>
